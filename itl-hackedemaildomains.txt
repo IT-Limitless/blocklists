@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-11-07 23:34                                            ##
+## zuletzt ueberarbeitet am: 2026-11-22 02:59                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-11-07 23:34                                                           ##
+## edited at: 2026-11-22 02:59                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-hackedemaildomains.blocktest.it-limitless.de
@@ -66,6 +66,8 @@ www.59220777.swh.strato-hosting.eu
 www.7plusclub.de
 8kfilmaward.de
 www.8kfilmaward.de
+a1.canadianpizzaolds.ca
+www.a1.canadianpizzaolds.ca
 a413405.bnc3.mailjet.com
 www.a413405.bnc3.mailjet.com
 aa.com
@@ -126,6 +128,8 @@ adk-gmbh.de
 www.adk-gmbh.de
 admin.shcpa.co.kr
 www.admin.shcpa.co.kr
+admin02cherryaircc.onmicrosoft.com
+www.admin02cherryaircc.onmicrosoft.com
 admisi.com
 www.admisi.com
 adpublica.com
@@ -268,6 +272,8 @@ alpha-bikes.de
 www.alpha-bikes.de
 alpinvest.com
 www.alpinvest.com
+alquilatucamioneta.com.ar
+www.alquilatucamioneta.com.ar
 altenlaw.de
 www.altenlaw.de
 altera.nl
@@ -326,6 +332,10 @@ ananda-ayurveda.nl
 www.ananda-ayurveda.nl
 andreas-schmid.de
 www.andreas-schmid.de
+anglecon.pro
+www.anglecon.pro
+angzdczvp.com.br
+www.angzdczvp.com.br
 antal.com
 www.antal.com
 antam.com
@@ -344,6 +354,8 @@ api.autovermietung-arndt.de
 www.api.autovermietung-arndt.de
 apl-landau.de
 www.apl-landau.de
+apnacomplex.com
+www.apnacomplex.com
 apothekenverbund-skopek.de
 www.apothekenverbund-skopek.de
 app-01.mail
@@ -362,6 +374,8 @@ ar-mittelholstein.de
 www.ar-mittelholstein.de
 arb.org.uk
 www.arb.org.uk
+arbe.org.uk
+www.arbe.org.uk
 arburg.com
 www.arburg.com
 arkitekt.se
@@ -380,6 +394,8 @@ arsenal.com
 www.arsenal.com
 arte-vida.de
 www.arte-vida.de
+articleboxes.com
+www.articleboxes.com
 artwerb.de
 www.artwerb.de
 as40284.com
@@ -432,6 +448,8 @@ aureliah.de
 www.aureliah.de
 auroraborealis-music.com
 www.auroraborealis-music.com
+austindunlap.allvcddvd.com
+www.austindunlap.allvcddvd.com
 auto-hoevel.de
 www.auto-hoevel.de
 autobid-hamburg.de
@@ -448,6 +466,8 @@ autoland-business.de
 www.autoland-business.de
 autoliv.com
 www.autoliv.com
+autoshippingmy.com
+www.autoshippingmy.com
 autovermietung-arndt.de
 www.autovermietung-arndt.de
 avantec.li
@@ -460,6 +480,10 @@ avo.de
 www.avo.de
 awh.eu
 www.awh.eu
+ayacucho.edu.pe
+www.ayacucho.edu.pe
+ayamans.com
+www.ayamans.com
 azo.com
 www.azo.com
 azores.gov.pt
@@ -524,6 +548,8 @@ barmalgas.de
 www.barmalgas.de
 barrick.com
 www.barrick.com
+barunastra.us
+www.barunastra.us
 bas.aero
 www.bas.aero
 basf.cso.coupahost.com
@@ -692,6 +718,8 @@ bl-bachmannlogi.de
 www.bl-bachmannlogi.de
 bladevision.de
 www.bladevision.de
+bling.com.br
+www.bling.com.br
 blogcorporativo.net
 www.blogcorporativo.net
 blsk.de
@@ -726,6 +754,8 @@ bolignano.net
 www.bolignano.net
 bollore.com
 www.bollore.com
+boltasindh.com
+www.boltasindh.com
 boomkwekerijhvanlaerhoven.com
 www.boomkwekerijhvanlaerhoven.com
 bootz-ohlmann.de
@@ -814,6 +844,8 @@ braun-moebel.de
 www.braun-moebel.de
 braunkoesslarn.de
 www.braunkoesslarn.de
+brbcable.com
+www.brbcable.com
 breer-hd.de
 www.breer-hd.de
 bremercity-magazin.de
@@ -900,6 +932,8 @@ bvse.de
 www.bvse.de
 bwk-seminare.de
 www.bwk-seminare.de
+bxkjyqxlc.com.br
+www.bxkjyqxlc.com.br
 bystronic.com
 www.bystronic.com
 c-axis.com
@@ -1040,6 +1074,8 @@ cemex.com
 www.cemex.com
 cemig.com.br
 www.cemig.com.br
+centrobiovita.com
+www.centrobiovita.com
 cepra.de
 www.cepra.de
 ceramtec.de
@@ -1164,6 +1200,8 @@ cob.go.ke
 www.cob.go.ke
 codext.de
 www.codext.de
+coffeechronicles.in
+www.coffeechronicles.in
 cofgi.org
 www.cofgi.org
 cohausz-leuchten.de
@@ -1262,6 +1300,8 @@ cpnyc.org
 www.cpnyc.org
 cpopex.com
 www.cpopex.com
+creapr.org.br
+www.creapr.org.br
 credo-hotel.my
 www.credo-hotel.my
 cretschmar.de
@@ -1318,6 +1358,8 @@ dachdecker-grund.de
 www.dachdecker-grund.de
 daflew.com
 www.daflew.com
+daily-detox.com
+www.daily-detox.com
 dair-alainn.de
 www.dair-alainn.de
 dako.de
@@ -1390,6 +1432,8 @@ de.sika.com
 www.de.sika.com
 de.storck.com
 www.de.storck.com
+deadplan.pro
+www.deadplan.pro
 deathcare.de
 www.deathcare.de
 decc.gov.ie
@@ -1404,6 +1448,8 @@ dehoga-nr.de
 www.dehoga-nr.de
 deinmalershop.de
 www.deinmalershop.de
+dekadepos.com
+www.dekadepos.com
 dekra.net
 www.dekra.net
 delahoy.de
@@ -1536,6 +1582,8 @@ domaine-des-pradelles.com
 www.domaine-des-pradelles.com
 dominionenergy.com
 www.dominionenergy.com
+donalp.com
+www.donalp.com
 dongkuangkj.com
 www.dongkuangkj.com
 dos-frentzen.de
@@ -1568,6 +1616,8 @@ drschaab.onmicrosoft.co
 www.drschaab.onmicrosoft.co
 drschaer.com
 www.drschaer.com
+dsackey.com
+www.dsackey.com
 dsgv.de
 www.dsgv.de
 dsiprojects.us
@@ -1610,6 +1660,8 @@ ebusco.co
 www.ebusco.co
 ebusco.com
 www.ebusco.com
+ebuyer.com
+www.ebuyer.com
 ecb.in
 www.ecb.in
 ecb.int
@@ -1694,6 +1746,8 @@ elektrotechnik-otto.de
 www.elektrotechnik-otto.de
 elingundeling.de
 www.elingundeling.de
+elitemotherlandtours.com
+www.elitemotherlandtours.com
 elkem.no
 www.elkem.no
 elpozo.com
@@ -1842,6 +1896,8 @@ enterprise.gov.ie
 www.enterprise.gov.ie
 entkernungberlin.de
 www.entkernungberlin.de
+entreprise123excv12.onmicrosoft.com
+www.entreprise123excv12.onmicrosoft.com
 entruempelung-schoeneberg.de
 www.entruempelung-schoeneberg.de
 environmentireland.ie
@@ -1986,6 +2042,8 @@ f194.i.mail.ru
 www.f194.i.mail.ru
 f297.i.mail.ru
 www.f297.i.mail.ru
+f2moto.com.br
+www.f2moto.com.br
 f328.i.mail.ru
 www.f328.i.mail.ru
 f9w.de
@@ -2032,6 +2090,8 @@ fdc-k.org
 www.fdc-k.org
 feedback.dpd.de
 www.feedback.dpd.de
+feedback.hurghada-lawyer.com
+www.feedback.hurghada-lawyer.com
 feminafin.co
 www.feminafin.co
 ferienwohnung-kreischer.de
@@ -2114,6 +2174,8 @@ flowgeneering.org
 www.flowgeneering.org
 fluor.com
 www.fluor.com
+focusguilds2012.com
+www.focusguilds2012.com
 follow-up-mailer.de
 www.follow-up-mailer.de
 fondium.eu
@@ -2124,6 +2186,8 @@ form.audiencepilot.com
 www.form.audiencepilot.com
 forstservice-boczek.de
 www.forstservice-boczek.de
+fortexmanufacturing.com
+www.fortexmanufacturing.com
 fortisinc.com
 www.fortisinc.com
 forum-media.cz
@@ -2154,6 +2218,10 @@ frankenbach.com
 www.frankenbach.com
 franz-bran.de
 www.franz-bran.de
+freediving.academy
+www.freediving.academy
+freeducation.co.uk
+www.freeducation.co.uk
 freifunk-mitteldeutschland.de
 www.freifunk-mitteldeutschland.de
 freight-world.com.au
@@ -2192,6 +2260,8 @@ fuhrmann-tore.de
 www.fuhrmann-tore.de
 funarpen.com.br
 www.funarpen.com.br
+fundacjailios.org
+www.fundacjailios.org
 futuredat-business.de
 www.futuredat-business.de
 futuredat-management.de
@@ -2224,6 +2294,8 @@ gatormail.co.uk
 www.gatormail.co.uk
 gayrs.com
 www.gayrs.com
+gcohgxgac.com.br
+www.gcohgxgac.com.br
 gd-ms.ca
 www.gd-ms.ca
 gdbiw.com
@@ -2362,6 +2434,8 @@ grassl.de
 www.grassl.de
 graute-richter.de
 www.graute-richter.de
+graveline-couteliers.com
+www.graveline-couteliers.com
 gravityconcepts.us
 www.gravityconcepts.us
 grigoriu-p.ro
@@ -2456,6 +2530,8 @@ handwerk-bw.de
 www.handwerk-bw.de
 handwerk.org
 www.handwerk.org
+hanedu.org
+www.hanedu.org
 hannah-arendt.de
 www.hannah-arendt.de
 hantverk-utbildning.se
@@ -2614,6 +2690,8 @@ horn-akademie.de
 www.horn-akademie.de
 hornbach-holding.com
 www.hornbach-holding.com
+hosngpackingss.com
+www.hosngpackingss.com
 hostandcompany.ie
 www.hostandcompany.ie
 hotel-sophia-warendorf.de
@@ -2748,6 +2826,8 @@ ifibi.de
 www.ifibi.de
 ifuf.de
 www.ifuf.de
+ig.com.br
+www.ig.com.br
 igelrettung-ortenau.de
 www.igelrettung-ortenau.de
 igv.com
@@ -2856,6 +2936,8 @@ inda-gymnasium.de
 www.inda-gymnasium.de
 indiainitiative.de
 www.indiainitiative.de
+indiavisiontv.com
+www.indiavisiontv.com
 indipa.de
 www.indipa.de
 indula.de
@@ -2962,6 +3044,8 @@ ipco.com
 www.ipco.com
 ipo.gov.uk
 www.ipo.gov.uk
+ips-logi.co.jp
+www.ips-logi.co.jp
 iq-baltrum.de
 www.iq-baltrum.de
 ir.elringklinger.com
@@ -3022,6 +3106,8 @@ j014.com
 www.j014.com
 jackcontracting.co
 www.jackcontracting.co
+jae.co.jp
+www.jae.co.jp
 jaeckering.de
 www.jaeckering.de
 jaggaer.com
@@ -3052,6 +3138,8 @@ jcl-logistics.com
 www.jcl-logistics.com
 jeanpaulmyne.it
 www.jeanpaulmyne.it
+jembawuks.travelincentralamerica.com
+www.jembawuks.travelincentralamerica.com
 jensniehaus.de
 www.jensniehaus.de
 jeronimo-martins.com
@@ -3060,6 +3148,10 @@ jeronimo-martins.pt
 www.jeronimo-martins.pt
 jfzba.jegcn.binvi
 www.jfzba.jegcn.binvi
+jgu.edu.in
+www.jgu.edu.in
+jicsolo.com
+www.jicsolo.com
 jima.or.jp
 www.jima.or.jp
 jl-logistic.de
@@ -3078,6 +3170,8 @@ johann-bunte.de
 www.johann-bunte.de
 john-spedition.de
 www.john-spedition.de
+jonin05.com
+www.jonin05.com
 journaldessitesduweb.com
 www.journaldessitesduweb.com
 jpmchase.co
@@ -3100,6 +3194,8 @@ juno.com
 www.juno.com
 jurisservice.de
 www.jurisservice.de
+jurnalsidoarjo.com
+www.jurnalsidoarjo.com
 justbe-shop.de
 www.justbe-shop.de
 jybaudot.fr
@@ -3134,6 +3230,8 @@ kaufbegleitung-immobilie-hamburg-stellingen.de
 www.kaufbegleitung-immobilie-hamburg-stellingen.de
 kbhome.com
 www.kbhome.com
+kbkzs.org
+www.kbkzs.org
 kbounces.swappie.com
 www.kbounces.swappie.com
 kcmcar.ma
@@ -3212,6 +3310,8 @@ kissel-spedition.de
 www.kissel-spedition.de
 kittec.de
 www.kittec.de
+kkn40hari.acssn.com.ng
+www.kkn40hari.acssn.com.ng
 klarnarefund-58636.firebaseapp.com
 www.klarnarefund-58636.firebaseapp.com
 klausalten.de
@@ -3278,6 +3378,8 @@ koras.com.bd
 www.koras.com.bd
 korbanvalvulasindustriais.com
 www.korbanvalvulasindustriais.com
+korne-ynanma.com
+www.korne-ynanma.com
 kosmetik-ayurveda-angela.de
 www.kosmetik-ayurveda-angela.de
 kosmetikstudio-langerwehe.de
@@ -3344,6 +3446,8 @@ kus-ulm.de
 www.kus-ulm.de
 kvg-bus.de
 www.kvg-bus.de
+kyrkligfornyelse.org
+www.kyrkligfornyelse.org
 kzyapi.net
 www.kzyapi.net
 l030072a.bbl.admin.ch
@@ -3370,6 +3474,8 @@ landgefluegel.de
 www.landgefluegel.de
 landlord-shop.co.uk
 www.landlord-shop.co.uk
+landlordtracks.com
+www.landlordtracks.com
 landpark-bioquelle.de
 www.landpark-bioquelle.de
 landsiedlung.de
@@ -3468,6 +3574,8 @@ list.db.com
 www.list.db.com
 listmonk.example.com
 www.listmonk.example.com
+lists.openwall.com
+www.lists.openwall.com
 lit.de
 www.lit.de
 liuguanfu.com
@@ -3546,6 +3654,8 @@ ltiglobal.com.br
 www.ltiglobal.com.br
 lu-entertainment.de
 www.lu-entertainment.de
+luc.edu
+www.luc.edu
 luehrsen.com
 www.luehrsen.com
 luf-baessler.de
@@ -3568,6 +3678,8 @@ lvp-npsarc-p002.ads.vhv.de
 www.lvp-npsarc-p002.ads.vhv.de
 lwl.org
 www.lwl.org
+lynnswig.com
+www.lynnswig.com
 m-tatami.net
 www.m-tatami.net
 m-track.de
@@ -3596,6 +3708,8 @@ magellan.aero
 www.magellan.aero
 maggi.de
 www.maggi.de
+magic.de
+www.magic.de
 magna.com
 www.magna.com
 magna.on.ca
@@ -3604,6 +3718,8 @@ mahou.es
 www.mahou.es
 mahsmtpappspp.ups.com
 www.mahsmtpappspp.ups.com
+mail-51-2.mymagenta.business
+www.mail-51-2.mymagenta.business
 mail-eu-central-1.coupahost.com
 www.mail-eu-central-1.coupahost.com
 mail-gateway.support
@@ -5638,6 +5754,8 @@ manutan.cz
 www.manutan.cz
 mapasgigantes.com
 www.mapasgigantes.com
+mapbookshop.ru
+www.mapbookshop.ru
 marathonelectric.com
 www.marathonelectric.com
 marathonpetroleum.com
@@ -5688,6 +5806,8 @@ med-fusspflege-augsburg.de
 www.med-fusspflege-augsburg.de
 mediaresourcegroup.de
 www.mediaresourcegroup.de
+medisept.com.au
+www.medisept.com.au
 meditation-transcendantale.be
 www.meditation-transcendantale.be
 medizin.uni-halle.de
@@ -5828,6 +5948,8 @@ moraychamber.co.uk
 www.moraychamber.co.uk
 moresco.de
 www.moresco.de
+moss.it
+www.moss.it
 mostar.de
 www.mostar.de
 mot.gov.il
@@ -5850,6 +5972,8 @@ msb.msbm.org.uk
 www.msb.msbm.org.uk
 msbm.org.uk
 www.msbm.org.uk
+msproducoeseeventos.com.br
+www.msproducoeseeventos.com.br
 mst.dk
 www.mst.dk
 mta-06.privateemail.com
@@ -6086,6 +6210,8 @@ newsletters-agorastore.fr
 www.newsletters-agorastore.fr
 newslettertogo.com
 www.newslettertogo.com
+newsmail.volksfreund.de
+www.newsmail.volksfreund.de
 newwork.com
 www.newwork.com
 nfgroup.sk
@@ -6156,6 +6282,8 @@ node04.secure-mailgate.com
 www.node04.secure-mailgate.com
 noerpel.de
 www.noerpel.de
+nolimit.buzz
+www.nolimit.buzz
 non-plus-ultra.de
 www.non-plus-ultra.de
 noordgroep.nl
@@ -6216,6 +6344,10 @@ nuubu.com
 www.nuubu.com
 ny.email.gs.com
 www.ny.email.gs.com
+o1su91b.onmicrosoft.com
+www.o1su91b.onmicrosoft.com
+oabma.org.br
+www.oabma.org.br
 oabolivia.com
 www.oabolivia.com
 oag.com
@@ -6232,6 +6364,8 @@ oceanboxcontainers.com
 www.oceanboxcontainers.com
 oci-global.com
 www.oci-global.com
+odakitap.com
+www.odakitap.com
 oetjen.de
 www.oetjen.de
 oetken-gongs.de
@@ -6242,6 +6376,8 @@ oetker-shop.de
 www.oetker-shop.de
 oettinger-getraenke.de
 www.oettinger-getraenke.de
+oetwaklzn.com.br
+www.oetwaklzn.com.br
 ofenbau-jockweg.de
 www.ofenbau-jockweg.de
 offergeld.eu
@@ -6280,6 +6416,8 @@ ologlcc.cn
 www.ologlcc.cn
 olympia-bergkamen.de
 www.olympia-bergkamen.de
+omega-balans.com
+www.omega-balans.com
 omexom.com
 www.omexom.com
 omida-vls.com
@@ -6304,6 +6442,8 @@ oocl.com
 www.oocl.com
 ootysavaari.com
 www.ootysavaari.com
+ooyala.live
+www.ooyala.live
 open-air-hamm.de
 www.open-air-hamm.de
 openhandwerk.de
@@ -6330,6 +6470,8 @@ oron-group.co.il
 www.oron-group.co.il
 osc.gov.on.ca
 www.osc.gov.on.ca
+osc.volksfreund.de
+www.osc.volksfreund.de
 osheaproperties.ie
 www.osheaproperties.ie
 osite.com
@@ -6354,6 +6496,8 @@ outdoorkult.de
 www.outdoorkult.de
 outlook.de
 www.outlook.de
+over.get-in.online
+www.over.get-in.online
 owa.artparkett.at
 www.owa.artparkett.at
 owa.barbarafriedhof.at
@@ -6392,6 +6536,8 @@ pacemobility.de
 www.pacemobility.de
 panopa.com
 www.panopa.com
+pansionpalmyra.com
+www.pansionpalmyra.com
 papas-olio.com
 www.papas-olio.com
 papier-mettler.com
@@ -6422,6 +6568,8 @@ pds.pdrserv.cind.se
 www.pds.pdrserv.cind.se
 pecol.pt
 www.pecol.pt
+pederneiras.sp.gov.br
+www.pederneiras.sp.gov.br
 pediadraft.com
 www.pediadraft.com
 pegafly.de
@@ -6528,6 +6676,8 @@ powerload.es
 www.powerload.es
 prace.cz
 www.prace.cz
+prc.luc.edu
+www.prc.luc.edu
 prealtys.com
 www.prealtys.com
 predictivedb.com
@@ -6610,6 +6760,8 @@ puzzlemap.de
 www.puzzlemap.de
 pw-fliesen.de
 www.pw-fliesen.de
+pxyazumah.disastersturbines.com
+www.pxyazumah.disastersturbines.com
 pyrmonter-welle.de
 www.pyrmonter-welle.de
 qdbhylog.com
@@ -6640,6 +6792,8 @@ rail.co.il
 www.rail.co.il
 railfeeding.com
 www.railfeeding.com
+ranocchi.it
+www.ranocchi.it
 raum-energie.de
 www.raum-energie.de
 raumausstattung-meyer.de
@@ -6852,6 +7006,8 @@ salvexmail.com
 www.salvexmail.com
 salvus.de
 www.salvus.de
+salzerkochconsultants.com
+www.salzerkochconsultants.com
 salzgitter-ag.de
 www.salzgitter-ag.de
 sammleraktien-online.de
@@ -7006,12 +7162,16 @@ secureserver.net
 www.secureserver.net
 securimport.com
 www.securimport.com
+seddict.com
+www.seddict.com
 segelnheiner.de
 www.segelnheiner.de
 seide-pur.de
 www.seide-pur.de
 sels.de
 www.sels.de
+semangatara.chronicfatigueinfo.com
+www.semangatara.chronicfatigueinfo.com
 send.grinda.ai
 www.send.grinda.ai
 send.meisterlampe.email
@@ -7356,6 +7516,8 @@ strictlydigital.net
 www.strictlydigital.net
 stuckateur-mueller.de
 www.stuckateur-mueller.de
+studiozp.com.mx
+www.studiozp.com.mx
 stulz.de
 www.stulz.de
 stute-fruits.de
@@ -7364,6 +7526,8 @@ suasio.de
 www.suasio.de
 subito-transport.com
 www.subito-transport.com
+suedwestbau.at
+www.suedwestbau.at
 suemo.de
 www.suemo.de
 suffel.com
@@ -7394,6 +7558,8 @@ sv-mistelgau.de
 www.sv-mistelgau.de
 sv-owingen.de
 www.sv-owingen.de
+sv13129.xserver.jp
+www.sv13129.xserver.jp
 sverigesbyggindustrier.se
 www.sverigesbyggindustrier.se
 sviva.gov.il
@@ -7508,6 +7674,8 @@ tecofab.eu.cr
 www.tecofab.eu.cr
 tecvia.com
 www.tecvia.com
+tee-on.com
+www.tee-on.com
 teha-querfurt.de
 www.teha-querfurt.de
 teixeiraduarte.pt
@@ -7544,6 +7712,8 @@ textilreinigung-weissewolke.de
 www.textilreinigung-weissewolke.de
 tfta.de
 www.tfta.de
+tgbeasytoshareorg.onmicrosoft.com
+www.tgbeasytoshareorg.onmicrosoft.com
 th-owl.de
 www.th-owl.de
 th3kevmaster74.de
@@ -7588,6 +7758,8 @@ thyssenkrupp.com
 www.thyssenkrupp.com
 ticket-kreis.de
 www.ticket-kreis.de
+tigerdoor.tigerwoodfloor.com
+www.tigerdoor.tigerwoodfloor.com
 tiitanclarity.com
 www.tiitanclarity.com
 timlord.autos
@@ -7596,6 +7768,8 @@ timocom.com
 www.timocom.com
 tip-group.com
 www.tip-group.com
+tipola.comfort-check.com
+www.tipola.comfort-check.com
 tirolia.at
 www.tirolia.at
 tischlerei-schoelermann.de
@@ -7630,6 +7804,8 @@ tk-online.de
 www.tk-online.de
 tlt-berlin.de
 www.tlt-berlin.de
+tltiehugu.com.br
+www.tltiehugu.com.br
 tm-ille.de
 www.tm-ille.de
 tm-mainfranken.de
@@ -7656,10 +7832,14 @@ top-magazin.de
 www.top-magazin.de
 toshibatec-tgis.com
 www.toshibatec-tgis.com
+totaliuyt03.onmicrosoft.com
+www.totaliuyt03.onmicrosoft.com
 tourismbelize.uk
 www.tourismbelize.uk
 toyotalongmile.ie
 www.toyotalongmile.ie
+tpg.com.au
+www.tpg.com.au
 tr62294740.mapasgigantes.com
 www.tr62294740.mapasgigantes.com
 tracking.ddu.linkwayfreight-ddu.com
@@ -7684,6 +7864,8 @@ tradingtwins.de
 www.tradingtwins.de
 trafikverket.se
 www.trafikverket.se
+training-bcd.org
+www.training-bcd.org
 tranetechnologies.com
 www.tranetechnologies.com
 trangotech.com
@@ -7766,6 +7948,8 @@ ucc.ie
 www.ucc.ie
 ucd.ie
 www.ucd.ie
+ugelilo.moqueguaeduca.edu.pe
+www.ugelilo.moqueguaeduca.edu.pe
 ukppolonia.pl
 www.ukppolonia.pl
 ukt-pro.de
@@ -7838,6 +8022,8 @@ untersee.com
 www.untersee.com
 untersteiner-immobilien.de
 www.untersteiner-immobilien.de
+uorak.com
+www.uorak.com
 upcmail.nl
 www.upcmail.nl
 uph.edu
@@ -7884,6 +8070,8 @@ vanrackingsystem.com
 www.vanrackingsystem.com
 vbe-hd.de
 www.vbe-hd.de
+vbnfootballkinds.onmicrosoft.com
+www.vbnfootballkinds.onmicrosoft.com
 vdaw.de
 www.vdaw.de
 vdi-fortbildungen.de
@@ -8036,12 +8224,16 @@ wasserschaenke.de
 www.wasserschaenke.de
 waterfordcastleresort.com
 www.waterfordcastleresort.com
+waterhawg.com
+www.waterhawg.com
 wavelabs.de
 www.wavelabs.de
 waves-team.de
 www.waves-team.de
 weatherford.com
 www.weatherford.com
+weatherkk.com
+www.weatherkk.com
 web.de
 www.web.de
 webmail.abelard.at
@@ -8100,6 +8292,8 @@ weston.ca
 www.weston.ca
 westpfalz-klinikum.de
 www.westpfalz-klinikum.de
+wetqwetwqet.comfort-check.com
+www.wetqwetwqet.comfort-check.com
 wetransfer.com
 www.wetransfer.com
 weyerhaeuser.com
@@ -8142,6 +8336,8 @@ wipotec.com
 www.wipotec.com
 wir-sind-mueritzer.de
 www.wir-sind-mueritzer.de
+wirangjos.clicklifestyles.com
+www.wirangjos.clicklifestyles.com
 wiresa.isid.es
 www.wiresa.isid.es
 wirloesenauf.de
@@ -8178,6 +8374,8 @@ wohnstore-hamburg.de
 www.wohnstore-hamburg.de
 wolterworks.de
 www.wolterworks.de
+wongpanitsuvarnabhumi.com
+www.wongpanitsuvarnabhumi.com
 wonkywolf.de
 www.wonkywolf.de
 woodpartners.fr
@@ -8218,6 +8416,8 @@ wxp.retarus.com
 www.wxp.retarus.com
 x32.com
 www.x32.com
+x8pjmua.onmicrosoft.com
+www.x8pjmua.onmicrosoft.com
 xcmail.net
 www.xcmail.net
 xlcargosolutions.com
@@ -8268,6 +8468,8 @@ yuexinlogisticscn.com
 www.yuexinlogisticscn.com
 yum.com
 www.yum.com
+yxdnsy.com
+www.yxdnsy.com
 z-art-therapie-atelier.de
 www.z-art-therapie-atelier.de
 z-u-g.org
