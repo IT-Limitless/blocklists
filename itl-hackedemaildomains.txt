@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-11-22 02:59                                            ##
+## zuletzt ueberarbeitet am: 2026-12-01 22:31                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-11-22 02:59                                                           ##
+## edited at: 2026-12-01 22:31                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-hackedemaildomains.blocktest.it-limitless.de
@@ -2532,6 +2532,8 @@ handwerk.org
 www.handwerk.org
 hanedu.org
 www.hanedu.org
+hanmudo.org
+www.hanmudo.org
 hannah-arendt.de
 www.hannah-arendt.de
 hantverk-utbildning.se
@@ -8360,6 +8362,8 @@ wisorhub.com
 www.wisorhub.com
 wizzsolutions.com
 www.wizzsolutions.com
+wlcxh.com
+www.wlcxh.com
 wlo.de
 www.wlo.de
 wls-alumni.de
