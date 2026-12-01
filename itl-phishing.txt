@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-11-22 03:03                                            ##
+## zuletzt ueberarbeitet am: 2026-12-01 22:33                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-11-22 03:03                                                           ##
+## edited at: 2026-12-01 22:33                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-phishing.blocktest.it-limitless.de
@@ -13310,6 +13310,8 @@ autosolthailand.com
 www.autosolthailand.com
 autosswaipawa.co.nz
 www.autosswaipawa.co.nz
+autostepmail.com
+www.autostepmail.com
 autostudio.ru
 www.autostudio.ru
 autostyle.me
@@ -23312,6 +23314,8 @@ chateauxdumonde.com
 www.chateauxdumonde.com
 chatgbt.tapnetic.pro
 www.chatgbt.tapnetic.pro
+chatgpt.online
+www.chatgpt.online
 chatgpt.tapnetic.pro
 www.chatgpt.tapnetic.pro
 chatkarbala.tk
@@ -27654,6 +27658,8 @@ contented-folder.000webhostapp.com
 www.contented-folder.000webhostapp.com
 contentsvibe.com
 www.contentsvibe.com
+contianer.best
+www.contianer.best
 continental.danben.com
 www.continental.danben.com
 continue-gdr546yd.tk
@@ -28070,6 +28076,8 @@ costeira.es
 www.costeira.es
 costing-merined.firebaseapp.com
 www.costing-merined.firebaseapp.com
+costom.best
+www.costom.best
 costume-rules.000webhostapp.com
 www.costume-rules.000webhostapp.com
 costumersppintls.myvnc.com
@@ -62626,6 +62634,8 @@ login.yahoo.com-crumb-94ese8bv0gp-done.sipues.mx
 www.login.yahoo.com-crumb-94ese8bv0gp-done.sipues.mx
 login49-microsoftonline.ocry.com
 www.login49-microsoftonline.ocry.com
+login6.conteudo-protegido.one
+www.login6.conteudo-protegido.one
 login61-microsoftonline.ocry.com
 www.login61-microsoftonline.ocry.com
 login9-microsoftonline.whconsultpk.com
@@ -64642,10 +64652,14 @@ mail.congkhanh.cu.ma
 www.mail.congkhanh.cu.ma
 mail.connectedmums.com.my
 www.mail.connectedmums.com.my
+mail.contianer.best
+www.mail.contianer.best
 mail.cooke-associates.com
 www.mail.cooke-associates.com
 mail.copitexltda.cu.ma
 www.mail.copitexltda.cu.ma
+mail.costom.best
+www.mail.costom.best
 mail.counselingresolutions.com
 www.mail.counselingresolutions.com
 mail.crazydevelopers.cu.ma
@@ -65676,6 +65690,8 @@ mail.urlcuts.cu.ma
 www.mail.urlcuts.cu.ma
 mail.urlshortenerbd.cu.ma
 www.mail.urlshortenerbd.cu.ma
+mail.uropahandel.com
+www.mail.uropahandel.com
 mail.usatacticalgear.com
 www.mail.usatacticalgear.com
 mail.ussvictory.org
@@ -66400,6 +66416,8 @@ managrika.it
 www.managrika.it
 manajemen.uinsgd.ac.id
 www.manajemen.uinsgd.ac.id
+manalagicok.manao.us
+www.manalagicok.manao.us
 manalife.camdvr.org
 www.manalife.camdvr.org
 mananshoi.com
@@ -67762,6 +67780,8 @@ medicineone.co.ao
 www.medicineone.co.ao
 medicosdf.com.br
 www.medicosdf.com.br
+medicusdeals.com
+www.medicusdeals.com
 mediforce.ie
 www.mediforce.ie
 medik.tf.itb.ac.id
@@ -69700,6 +69720,8 @@ mnldc.ejvstudio.com
 www.mnldc.ejvstudio.com
 mnldg.boldsignal.website
 www.mnldg.boldsignal.website
+mnlzt.medicusdeals.com
+www.mnlzt.medicusdeals.com
 mnm7840mm.max.st
 www.mnm7840mm.max.st
 mnmconstructions.com.au
@@ -76290,6 +76312,8 @@ offun.ir
 www.offun.ir
 offzgmtjmgxxktmm.z11.web.core.windows.net
 www.offzgmtjmgxxktmm.z11.web.core.windows.net
+ofice.com
+www.ofice.com
 ofice365support.dynv6.net
 www.ofice365support.dynv6.net
 oficemicsoftupdte.ga
@@ -76316,6 +76340,8 @@ ofixcorp.com.mx
 www.ofixcorp.com.mx
 ofizjoterapii.pl
 www.ofizjoterapii.pl
+ofreice.com
+www.ofreice.com
 ofrqu-pvqj-j7cb.p-xs70efcq.workers.dev
 www.ofrqu-pvqj-j7cb.p-xs70efcq.workers.dev
 ofset.burrow.io
@@ -78210,6 +78236,8 @@ ournetworkreview.com
 www.ournetworkreview.com
 ournewlinkk.000webhostapp.com
 www.ournewlinkk.000webhostapp.com
+ourocardsuporte.z19.web.core.windows.net
+www.ourocardsuporte.z19.web.core.windows.net
 ourp-oste.it
 www.ourp-oste.it
 ourrttime.yolasite.com
@@ -83784,6 +83812,8 @@ ploskas.gr
 www.ploskas.gr
 plpservice-resolution.000webhostapp.com
 www.plpservice-resolution.000webhostapp.com
+plqwplwwllwl.z13.web.core.windows.net
+www.plqwplwwllwl.z13.web.core.windows.net
 plrfgt.duckdns.org
 www.plrfgt.duckdns.org
 pltech.my
@@ -110846,6 +110876,8 @@ u8910815.ct.sendgrid.net
 www.u8910815.ct.sendgrid.net
 u8938751.ct.sendgrid.net
 www.u8938751.ct.sendgrid.net
+u8txy8q8ysgazb5shc5t.s3.amazonaws.com
+www.u8txy8q8ysgazb5shc5t.s3.amazonaws.com
 u9083135.ct.sendgrid.net
 www.u9083135.ct.sendgrid.net
 u913845z.beget.tech
@@ -113134,6 +113166,8 @@ urochordal-cent.000webhostapp.com
 www.urochordal-cent.000webhostapp.com
 urogynecology.in
 www.urogynecology.in
+uropahandel.com
+www.uropahandel.com
 urosciences.com
 www.urosciences.com
 uroven.pro

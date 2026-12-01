@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-11-22 03:11                                            ##
+## zuletzt ueberarbeitet am: 2026-12-01 22:37                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-11-22 03:11                                                           ##
+## edited at: 2026-12-01 22:37                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-spam.blocktest.it-limitless.de
@@ -454,6 +454,8 @@ antal.com
 www.antal.com
 antam.com
 www.antam.com
+anti-dupe.com
+www.anti-dupe.com
 antolin.com
 www.antolin.com
 anwaltskanzlei-steinert.de
@@ -2140,6 +2142,8 @@ eeb.org
 www.eeb.org
 eeotech.de
 www.eeotech.de
+eewrw.com
+www.eewrw.com
 efl.global
 www.efl.global
 efw-verkehrsgesellschaft.de
@@ -5888,6 +5892,8 @@ oceanboxcontainers.com
 www.oceanboxcontainers.com
 oci-global.com
 www.oci-global.com
+ocnk8.net
+www.ocnk8.net
 octf-mall.net
 www.octf-mall.net
 odi7.smerep.fr
@@ -6140,6 +6146,8 @@ papier-mettler.com
 www.papier-mettler.com
 parentalvalues.com
 www.parentalvalues.com
+parkaname.com
+www.parkaname.com
 parships.com
 www.parships.com
 parts-for-beta.com
@@ -6424,6 +6432,8 @@ pzfhewhtuxvxmmuoaw.speakupthisisgreatt.org
 www.pzfhewhtuxvxmmuoaw.speakupthisisgreatt.org
 q8s5g7hffzuqxpauoae1j4t6xfcfy4hoa2lly2zzx27utn3zlin64sixnffx.es
 www.q8s5g7hffzuqxpauoae1j4t6xfcfy4hoa2lly2zzx27utn3zlin64sixnffx.es
+qcqfzx.com
+www.qcqfzx.com
 qdbhylog.com
 www.qdbhylog.com
 qebui.smsendi.pl
@@ -7938,6 +7948,8 @@ ucd.ie
 www.ucd.ie
 ucgzvhtzf.com.br
 www.ucgzvhtzf.com.br
+ud17.udmedia.de
+www.ud17.udmedia.de
 ueinpwfpb.com.br
 www.ueinpwfpb.com.br
 ujy-20250510ovr
@@ -8186,6 +8198,8 @@ vm.bwl.de
 www.vm.bwl.de
 vm.hostglobal.ws
 www.vm.hostglobal.ws
+vmi2914150.contaboserver.net
+www.vmi2914150.contaboserver.net
 vmr0dvmlkc1.dako.de
 www.vmr0dvmlkc1.dako.de
 vmta.klaviyomail.com
@@ -8614,6 +8628,8 @@ yuzoo.pw
 www.yuzoo.pw
 yvul.ollygan.fr
 www.yvul.ollygan.fr
+yxdnsy.com
+www.yxdnsy.com
 z-art-therapie-atelier.de
 www.z-art-therapie-atelier.de
 z-u-g.org

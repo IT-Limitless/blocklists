@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-11-22 03:11                                            ##
+## zuletzt ueberarbeitet am: 2026-12-01 22:38                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-11-22 03:11                                                           ##
+## edited at: 2026-12-01 22:38                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-tracking.blocktest.it-limitless.de
@@ -416,6 +416,8 @@ flashtalking.com
 www.flashtalking.com
 fonts.gstatic.com
 www.fonts.gstatic.com
+fra1.qualtrics.com
+www.fra1.qualtrics.com
 freewheel.tv
 www.freewheel.tv
 frontend.adhslx.com
@@ -568,6 +570,8 @@ mail.statik-bauphysik.at
 www.mail.statik-bauphysik.at
 mailtrack.io
 www.mailtrack.io
+mandrillapp.com
+www.mandrillapp.com
 marchex.com
 www.marchex.com
 marketing.rakuten.com
@@ -742,6 +746,8 @@ rubiconproject.com
 www.rubiconproject.com
 rules.quantcount.com
 www.rules.quantcount.com
+s84w7g5c.r.us-east-1.awstrack.me
+www.s84w7g5c.r.us-east-1.awstrack.me
 samba.tv
 www.samba.tv
 sb.scorecardresearch.com
@@ -1046,6 +1052,8 @@ unsubscribe.mailchimpapp.net
 www.unsubscribe.mailchimpapp.net
 uppr.de
 www.uppr.de
+ups.analytics.yahoo.com
+www.ups.analytics.yahoo.com
 use1-track.atlassian.com
 www.use1-track.atlassian.com
 usemax.de
@@ -1124,6 +1132,8 @@ wunderkind.co
 www.wunderkind.co
 www-google-analytics.l.google.com
 www.www-google-analytics.l.google.com
+wx439vxm.r.us-east-1.awstrack.me
+www.wx439vxm.r.us-east-1.awstrack.me
 xandr.com
 www.xandr.com
 xaxis.com
