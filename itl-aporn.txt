@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-11-22 02:59                                            ##
+## zuletzt ueberarbeitet am: 2026-12-05 00:47                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-11-22 02:59                                                           ##
+## edited at: 2026-12-05 00:47                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-aporn.blocktest.it-limitless.de
@@ -28,10 +28,6 @@ www.1480222913.rsc.cdn77.org
 www.18better.com
 18yo.pro
 www.18yo.pro
-hotgrls1671.page.link
-www.hotgrls1671.page.link
-hotgrls1674.page.link
-www.hotgrls1674.page.link
 1x1rank.com
 www.1x1rank.com
 24video.pw
@@ -134,14 +130,10 @@ bbc.bizarresexuality.com
 www.bbc.bizarresexuality.com
 bdsmcode.de
 www.bdsmcode.de
-bdsmcode.de
-www.bdsmcode.de
 bdsmtest.org
 www.bdsmtest.org
 bdstory.info
 www.bdstory.info
-bdsmtest.org
-www.bdsmtest.org
 beacons.ai
 www.beacons.ai
 beeg.ac
@@ -350,6 +342,8 @@ darkxxx.xyz
 www.darkxxx.xyz
 darkyoungporn.naughtyseries.top
 www.darkyoungporn.naughtyseries.top
+date.reifefrauen.com
+www.date.reifefrauen.com
 de-stage15.pornhub.com
 www.de-stage15.pornhub.com
 de-stage21.pornhub.com
@@ -430,14 +424,20 @@ emailer.pornhub.com
 www.emailer.pornhub.com
 eporner.com
 www.eporner.com
+ero-advertising.com
+www.ero-advertising.com
 erotyczne.org
 www.erotyczne.org
 es.pornhub.com
 www.es.pornhub.com
 escort-online.it
 www.escort-online.it
+escort.es
+www.escort.es
 escorts-mallorca.es
 www.escorts-mallorca.es
+esort.es
+www.esort.es
 eurogirlescort.nl
 www.eurogirlescort.nl
 euronudism.nudismlife.in.net
@@ -464,6 +464,8 @@ fatalyoung.germanyxxx.top
 www.fatalyoung.germanyxxx.top
 feedback.pornhub.com
 www.feedback.pornhub.com
+fettes-geknartze.de
+www.fettes-geknartze.de
 fhg.sexart.com
 www.fhg.sexart.com
 filthy7.com
@@ -652,6 +654,10 @@ homo.xxx
 www.homo.xxx
 hotboysnearby.net
 www.hotboysnearby.net
+hotgrls1671.page.link
+www.hotgrls1671.page.link
+hotgrls1674.page.link
+www.hotgrls1674.page.link
 hotmovs.tube
 www.hotmovs.tube
 hqteenclips.com
@@ -1310,6 +1316,8 @@ redwap.me
 www.redwap.me
 redwap.xyz
 www.redwap.xyz
+reifefrauen.com
+www.reifefrauen.com
 retro.nudism.in.net
 www.retro.nudism.in.net
 retronpage.com.ru

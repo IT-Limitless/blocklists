@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-11-22 03:03                                            ##
+## zuletzt ueberarbeitet am: 2026-12-05 00:49                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-11-22 03:03                                                           ##
+## edited at: 2026-12-05 00:49                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-malvertising.blocktest.it-limitless.de
@@ -2752,6 +2752,8 @@ de17a.com
 www.de17a.com
 dealdotcom.com
 www.dealdotcom.com
+dealtime-diamond-agreements-flight.trycloudflare.com
+www.dealtime-diamond-agreements-flight.trycloudflare.com
 deanmediagroup.com
 www.deanmediagroup.com
 debtbusterloans.com
@@ -4712,6 +4714,8 @@ spywords.com
 www.spywords.com
 srwww1.com
 www.srwww1.com
+staging17.room-meet.us
+www.staging17.room-meet.us
 star-advertising.com
 www.star-advertising.com
 starffa.com
