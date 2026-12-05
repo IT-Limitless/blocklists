@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-12-01 22:33                                            ##
+## zuletzt ueberarbeitet am: 2026-12-05 01:18                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-12-01 22:33                                                           ##
+## edited at: 2026-12-05 01:18                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-phishing.blocktest.it-limitless.de
@@ -32,6 +32,10 @@ www.000000000000000000000000000000000000dbscrfg.000webhostapp.com
 www.000000000000000000000000000yteyeuya.000webhostapp.com
 00000000000000000dhl.000webhostapp.com
 www.00000000000000000dhl.000webhostapp.com
+stellalellouche-psychotherapie.fr
+www.stellalellouche-psychotherapie.fr
+sgaa.me
+www.sgaa.me
 00000000000000rqrewewrwrdfq.000webhostapp.com
 www.00000000000000rqrewewrwrdfq.000webhostapp.com
 0000000000000qowowiieueu0000000.000webhostapp.com
