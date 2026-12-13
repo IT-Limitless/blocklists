@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-12-05 01:18                                            ##
+## zuletzt ueberarbeitet am: 2026-12-13 01:57                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-12-05 01:18                                                           ##
+## edited at: 2026-12-13 01:57                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-malvertising.blocktest.it-limitless.de
@@ -30,6 +30,8 @@ www.123found.com
 www.123fullview.club
 123movies.se
 www.123movies.se
+rangbazi.org
+www.rangbazi.org
 123moviesflix.club
 www.123moviesflix.club
 123moviesfree.vc
@@ -50,6 +52,12 @@ www.123series.nl
 www.140proof.com
 180hits.de
 www.180hits.de
+tech-arrow.com
+www.tech-arrow.com
+cdn.jwplayer.com
+www.cdn.jwplayer.com
+teal-consulting.de
+www.teal-consulting.de
 180searchassistant.com
 www.180searchassistant.com
 1x1rank.com
