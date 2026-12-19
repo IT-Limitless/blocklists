@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-12-05 01:23                                            ##
+## zuletzt ueberarbeitet am: 2026-12-13 02:02                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-12-05 01:23                                                           ##
+## edited at: 2026-12-13 02:02                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-spam.blocktest.it-limitless.de
@@ -32,6 +32,70 @@ www.004.de-mx.crsend.com
 www.005.de-mx.crsend.com
 006.de-mx.crsend.com
 www.006.de-mx.crsend.com
+bb.qtly2024.com
+www.bb.qtly2024.com
+euuw.dvpxo.remarkablyflawless.info
+www.euuw.dvpxo.remarkablyflawless.info
+gogies.net
+www.gogies.net
+icloudstorageag.com
+www.icloudstorageag.com
+imgprom.com
+www.imgprom.com
+imperiumskills.info
+www.imperiumskills.info
+inbebjhbog.com
+www.inbebjhbog.com
+insidechina.net
+www.insidechina.net
+iptesetxkeys.com
+www.iptesetxkeys.com
+jorfouj.xyz
+www.jorfouj.xyz
+kaufland-marktplatz.de
+www.kaufland-marktplatz.de
+lenixarion.com
+www.lenixarion.com
+licell.skin
+www.licell.skin
+limecastle.co.uk
+www.limecastle.co.uk
+lkabuif.servicecentre.info
+www.lkabuif.servicecentre.info
+m3.qp-mail.com
+www.m3.qp-mail.com
+mail.gogies.net
+www.mail.gogies.net
+mail.lenixarion.com
+www.mail.lenixarion.com
+mail.mark-i.jp
+www.mail.mark-i.jp
+mail.whenthefork.com
+www.mail.whenthefork.com
+metdomls.com
+www.metdomls.com
+mq6gu0m76dmeoqu2beqq.com
+www.mq6gu0m76dmeoqu2beqq.com
+nt7xts92at.com
+www.nt7xts92at.com
+offers4u.sa.com
+www.offers4u.sa.com
+openclawsetup.dev
+www.openclawsetup.dev
+pharmacierca.space
+www.pharmacierca.space
+plisera.com
+www.plisera.com
+pmdswk.net
+www.pmdswk.net
+ppx0p78cl9.com
+www.ppx0p78cl9.com
+tremplinstoique.com
+www.tremplinstoique.com
+v1.hnxb555.com
+www.v1.hnxb555.com
+yxdnsy.com
+www.yxdnsy.com
 007.de-mx.crsend.com
 www.007.de-mx.crsend.com
 008.de-mx.crsend.com
@@ -42,6 +106,82 @@ www.009.de-mx.crsend.com
 www.00fs6df.enence.net
 010.de-mx.crsend.com
 www.010.de-mx.crsend.com
+51yzoga5zx.com
+www.51yzoga5zx.com
+972fbpo03c.com
+www.972fbpo03c.com
+a.b.c.d.j.k.l.n.o.b.conyou.shop
+www.a.b.c.d.j.k.l.n.o.b.conyou.shop
+bius.com.br
+www.bius.com.br
+bnvfrozenkings25.onmicrosoft.com
+www.bnvfrozenkings25.onmicrosoft.com
+cfmblwv4rx.com
+www.cfmblwv4rx.com
+devicesecurityprotectionlate.com
+www.devicesecurityprotectionlate.com
+dfggameroud444.onmicrosoft.com
+www.dfggameroud444.onmicrosoft.com
+dhgejhfgrutus4dfoldclub.onmicrosoft.com
+www.dhgejhfgrutus4dfoldclub.onmicrosoft.com
+email-telekom.de
+www.email-telekom.de
+empowertags.com
+www.empowertags.com
+ertfatoukatignaniarou.onmicrosoft.com
+www.ertfatoukatignaniarou.onmicrosoft.com
+fjxa26nzks.com
+www.fjxa26nzks.com
+free.butsss.online
+www.free.butsss.online
+gdgthoopleague2504.onmicrosoft.com
+www.gdgthoopleague2504.onmicrosoft.com
+hotmail2.bebopstation.com
+www.hotmail2.bebopstation.com
+infobimtech44.onmicrosoft.com
+www.infobimtech44.onmicrosoft.com
+infoprotesh22.onmicrosoft.com
+www.infoprotesh22.onmicrosoft.com
+infowetech33.onmicrosoft.com
+www.infowetech33.onmicrosoft.com
+mail.bebopstation.com
+www.mail.bebopstation.com
+mail.befunhub.biz
+www.mail.befunhub.biz
+mail.empowertags.com
+www.mail.empowertags.com
+mail.freebitco.in
+www.mail.freebitco.in
+mailer.chicle.com.hk
+www.mailer.chicle.com.hk
+mani59.americanrulik.center
+www.mani59.americanrulik.center
+organisation555.onmicrosoft.com
+www.organisation555.onmicrosoft.com
+organisation77.onmicrosoft.com
+www.organisation77.onmicrosoft.com
+organisation82.onmicrosoft.com
+www.organisation82.onmicrosoft.com
+oueac.onmicrosoft.com
+www.oueac.onmicrosoft.com
+plikhockeyplaying01.onmicrosoft.com
+www.plikhockeyplaying01.onmicrosoft.com
+plikhockeyplaying04.onmicrosoft.com
+www.plikhockeyplaying04.onmicrosoft.com
+qsdeldersclash.onmicrosoft.com
+www.qsdeldersclash.onmicrosoft.com
+qzoihzdoqzhisdotus4dlivet.onmicrosoft.com
+www.qzoihzdoqzhisdotus4dlivet.onmicrosoft.com
+vbneldersclash.onmicrosoft.com
+www.vbneldersclash.onmicrosoft.com
+vfggamerisons999.onmicrosoft.com
+www.vfggamerisons999.onmicrosoft.com
+wdffrostbornwarriors01.onmicrosoft.com
+www.wdffrostbornwarriors01.onmicrosoft.com
+wxcvhoopleaguee04.onmicrosoft.com
+www.wxcvhoopleaguee04.onmicrosoft.com
+zenithgrouptng557.onmicrosoft.com
+www.zenithgrouptng557.onmicrosoft.com
 01dc23c2.ac
 www.01dc23c2.ac
 01dc978b.ac

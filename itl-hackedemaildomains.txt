@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-12-05 01:17                                            ##
+## zuletzt ueberarbeitet am: 2026-12-13 01:56                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-12-05 01:17                                                           ##
+## edited at: 2026-12-13 01:56                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-hackedemaildomains.blocktest.it-limitless.de
@@ -24,6 +24,58 @@ itl-hackedemaildomains.blocktest.it-limitless.de
 www.00fs6df.enence.net
 06j0.com
 www.06j0.com
+aodllc.org
+www.aodllc.org
+dns.hoteldemexicowtc.com.mx
+www.dns.hoteldemexicowtc.com.mx
+em1774.intellistack.com
+www.em1774.intellistack.com
+em2231.globalalumni.org
+www.em2231.globalalumni.org
+em2686.hgicrusade.com
+www.em2686.hgicrusade.com
+em303.withme.com
+www.em303.withme.com
+em9034.kingoffreight.com
+www.em9034.kingoffreight.com
+em9501.techdevelopments.co
+www.em9501.techdevelopments.co
+gbm.com.mx
+www.gbm.com.mx
+ginnybedellphotography.com
+www.ginnybedellphotography.com
+globalalumni.org
+www.globalalumni.org
+hoteldemexicowtc.com.mx
+www.hoteldemexicowtc.com.mx
+icsadviseurs.nl
+www.icsadviseurs.nl
+investing.com
+www.investing.com
+jurajskiecentrum.pl
+www.jurajskiecentrum.pl
+kingoffreight.com
+www.kingoffreight.com
+kitapyurdu.com
+www.kitapyurdu.com
+mailgw.unsj.edu.ar
+www.mailgw.unsj.edu.ar
+mark-i.jp
+www.mark-i.jp
+mistercalcio.it
+www.mistercalcio.it
+my.zalando.de
+www.my.zalando.de
+news.meteocity.com
+www.news.meteocity.com
+news.veepee.de
+www.news.veepee.de
+norskdesign.de
+www.norskdesign.de
+notificaciones.gbm.com.mx
+www.notificaciones.gbm.com.mx
+portaldifundiysuma.unsj.edu.ar
+www.portaldifundiysuma.unsj.edu.ar
 11880.com
 www.11880.com
 163.com

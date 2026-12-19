@@ -6,7 +6,7 @@
 ## oder besuche unseren Blog auf blog.it-limitless.de                                    ##
 ## oder wirke an den Blocklisten über GitHub mit:                                        ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## zuletzt ueberarbeitet am: 2026-12-05 01:23                                            ##
+## zuletzt ueberarbeitet am: 2026-12-13 02:03                                            ##
 ## Haftung ausgeschlossen!                                                               ##
 ##                                                                                       ##
 ## To import this list, please use the link of ITLurl.de/blocklists/listnamexyz only     ##
@@ -15,7 +15,7 @@
 ## or visit our blog at blog.it-limitless.de                                             ##
 ## or add/remove the domain at the corresponding blocklist at                            ##
 ## https://github.com/IT-Limitless/blocklists                                            ##
-## edited at: 2026-12-05 01:23                                                           ##
+## edited at: 2026-12-13 02:03                                                           ##
 ## No liability taken!                                                                   ##
 ###########################################################################################
 itl-tracking.blocktest.it-limitless.de
@@ -28,6 +28,20 @@ www.22026153.hs-sites-na2.com
 www.33across.com
 4bets.pro
 www.4bets.pro
+open-click.smtplw.com.br
+www.open-click.smtplw.com.br
+redirectoffertrack.com
+www.redirectoffertrack.com
+subscriptions.pstmrk.it
+www.subscriptions.pstmrk.it
+track.pstmrk.it
+www.track.pstmrk.it
+trackingservice.monday.com
+www.trackingservice.monday.com
+trk.klclick.com
+www.trk.klclick.com
+google-analytics.com
+www.google-analytics.com
 4cfs7prl.r.eu-west-1.awstrack.me
 www.4cfs7prl.r.eu-west-1.awstrack.me
 4f2o1f.bf01x.hubspotemail.net
